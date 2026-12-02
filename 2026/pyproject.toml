@@ -1,0 +1,6 @@
+[project]
+name = "aoc2026"
+version = "0.1.0"
+requires-python = ">=3.11"
+# Packages go here (or: `uv add <package>`) – shared by all days.
+dependencies = []
